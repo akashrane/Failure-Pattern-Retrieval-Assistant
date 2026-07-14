@@ -1,0 +1,8 @@
+[
+  {
+    "_comment": "Template for your hand-labeled eval set. For each query, fill in the ground-truth incident id(s) that a domain-reasonable person would agree are the correct 'similar case' match, after you've generated your corpus. Aim for 30-50 of these -- quality over quantity.",
+    "query": "Equipment: gas_turbine | Component: bearing\nEngineer note: Bearing temperature climbing steadily over the last week, slight metallic smell near the bearing housing during inspection.",
+    "expected_failure_mode": "bearing_wear",
+    "expected_incident_ids": ["FILL_IN_AFTER_GENERATING_CORPUS"]
+  }
+]

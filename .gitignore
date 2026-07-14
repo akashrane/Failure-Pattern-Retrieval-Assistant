@@ -1,0 +1,6 @@
+data/chroma_db/
+data/incidents.json
+data/bm25_index.pkl
+.env
+__pycache__/
+.venv/
